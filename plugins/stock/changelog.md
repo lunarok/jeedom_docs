@@ -2,6 +2,17 @@
 
 Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'information dans cette section, c'est qu'elle n'intègre aucune nouveauté majeure. Cela peut être un ajout de documentation, une correction de documentation, des traductions ou bien de la correction de bugs mineurs.
 
+## Décembre 2026
+
+- Compatibilité avec PHP 8
+- Ajouter, consommer ou fixer un stock fonctionne et l'état est actualisé aussitôt
+- Un produit épuisé passe à 0 et apparaît dans la liste des produits épuisés
+- Ajouter un produit à une liste n'ajoute plus tous les produits sous le minimum
+- Si Grocy est injoignable, les dernières valeurs sont conservées et la purge ne supprime plus rien
+- Les codes-barres sont lus avec Grocy 3 et suivants
+- Mots de passe et clés ne sont plus écrits dans les logs
+- Les messages d'erreur s'affichent de nouveau dans l'interface avec Jeedom 4.4 et suivants
+
 ## 30 Mai 2020
 
 Ajout d'une commande de purge des équipements de produits supprimés

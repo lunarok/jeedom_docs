@@ -2,6 +2,17 @@
 
 Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'information dans cette section, c'est qu'elle n'intègre aucune nouveauté majeure. Cela peut être un ajout de documentation, une correction de documentation, des traductions ou bien de la correction de bugs mineurs.
 
+## Décembre 2026
+
+- La synthèse vocale accepte tous les caractères et n'est lue qu'une fois le son prêt
+- « Jouer TTS » ne déclenche plus d'autres commandes
+- Les outils sont trouvés avec Debian 12
+- Les commandes avec argument fonctionnent, par exemple `volume 50`
+- L'envoi d'un fichier ADB fonctionne
+- Un appareil éteint ne bloque plus les autres
+- Mots de passe et clés ne sont plus écrits dans les logs
+- Les messages d'erreur s'affichent de nouveau dans l'interface avec Jeedom 4.4 et suivants
+
 ## Version mai 2021
 
 Passage sur le moteur de dépendances du core 4.2
