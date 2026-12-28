@@ -2,6 +2,16 @@
 
 Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'information dans cette section, c'est qu'elle n'intègre aucune nouveauté majeure. Cela peut être un ajout de documentation, une correction de documentation, des traductions ou bien de la correction de bugs mineurs.
 
+## Décembre 2026
+
+- **Action nécessaire** : sauvegarder chaque Shelly Plus, Pro, Gen3 ou Gen4 pour recevoir ses changements d'état en temps réel et créer ses nouvelles commandes
+- Tous les Shelly récents sont pris en charge avec le type « Automatique » : relais, volets, variateurs, ampoules, fil pilote, compteurs d'énergie, entrées, capteurs de température, humidité, fuite, fumée, présence et luminosité
+- La génération est détectée sur l'appareil : le Shelly 1 Pro et les modèles récents déclarés comme anciens remontent de nouveau leur état
+- Le mot de passe des Shelly récents est pris en charge
+- Un Shelly sur pile est lu à son réveil et n'est hors ligne qu'après un jour sans nouvelle
+- Shelly Duo en mode cloud : les commandes sont créées
+- Un Shelly en erreur n'empêche plus l'actualisation des autres
+
 ## Version mai 2021
 
 Passage sur le moteur de dépendances du core 4.2
