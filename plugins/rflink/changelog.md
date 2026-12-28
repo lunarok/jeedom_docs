@@ -9,6 +9,7 @@ Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'infor
 - Les nouveaux appareils sont créés activés
 - Corrections pour PHP 8, sur le statut de la passerelle et les volets RTS
 - Après une coupure, le démon essaie de se reconnecter sans limite
+- Les messages d'erreur s'affichent de nouveau dans l'interface avec Jeedom 4.4 et suivants
 
 ## Version juillet 2023
 

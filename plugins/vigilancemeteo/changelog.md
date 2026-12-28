@@ -7,7 +7,7 @@ Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'infor
 - **Action nécessaire pour le surf** : choisir une localisation puis sauvegarder chaque équipement existant
 - Vigilance, pluie à 1h, recherche de ville, plages et surf fonctionnent de nouveau, avec les nouvelles adresses de Météo-France. Cet accès n'est pas officiel et peut changer : pour une vigilance plus fiable, utiliser le plugin Météo France, qui passe par l'API officielle
 - Surf : `minimum` contient la hauteur significative des vagues, `maximum` la hauteur maximale et `compassDirection` un angle en degrés
-- Pollens : la source pollens.fr a fermé et n'a pas de remplaçante chez Météo-France, les niveaux passent à « inconnu »
+- **Pollens** : pollens.fr ayant fermé, les niveaux viennent de l'indice d'Atmo France, sans clé, pour six espèces ; les autres restent à « inconnu ». La latitude et la longitude de la localisation sont maintenant nécessaires
 - Vigilance : la Corse est reconnue avec la localisation Jeedom, et un département absent ou hors métropole n'affiche plus « vert »
 - Alertes globales : une panne du flux ne bloque plus les autres mises à jour
 - Qualité de l'air : la connexion est chiffrée, la clé n'est plus écrite dans les logs et une mesure absente n'est plus enregistrée à 0
