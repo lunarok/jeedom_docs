@@ -38,6 +38,10 @@ Vous pouvez sélectionner une Gateway série
 
 Vous pouvez ajouter des Gateways réseaux.
 
+* « Réseau client » : Jeedom se connecte à la passerelle
+
+* « Réseau serveur » : la passerelle se connecte à Jeedom. Si vous en avez plusieurs (ESP32, ESP8266...), cochez « Plusieurs passerelles ». Chacune doit avoir une adresse IP fixe
+
 ### Menu mySensors
 
 Vous retrouverez toute la configuration des équipements (informations et commandes) dans le menu Plugins->Protocole domotique->mySensors
