@@ -4,6 +4,7 @@ Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'infor
 
 ## Décembre 2026
 
+- Un groupe devenu supergroupe est suivi automatiquement : son contact garde son nom et ses réglages
 - Les photos reçues sont enregistrées, sous le nom `<utilisateur>.jpg`
 - Un nouveau contact doit d'abord envoyer un message texte, avec l'acceptation des nouveaux contacts activée, avant de pouvoir envoyer un fichier
 - Une URL contenant `&` fonctionne avec ou sans guillemets dans les options

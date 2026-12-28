@@ -4,6 +4,10 @@ Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'infor
 
 ## Décembre 2026
 
+- **Dépendances à réinstaller** : le plugin s'installe de nouveau avec les versions récentes de Node.js
+- Nouveau réglage de l'heure envoyée aux nœuds : UTC (par défaut) ou heure locale
+- Nouvelle option « Plusieurs passerelles » en mode « Réseau serveur » : les passerelles ESP32 ou ESP8266 sont distinguées par leur adresse IP. Relancer une inclusion après l'avoir activée
+- Après une coupure, le démon essaie de se reconnecter sans limite
 - Les nouveaux nœuds sont créés activés
 - Un démon ou un Jeedom injoignable est signalé dans le log, et le démon ne s'arrête plus
 - Retrait de l'ancien mode maître/esclave de la page de configuration
