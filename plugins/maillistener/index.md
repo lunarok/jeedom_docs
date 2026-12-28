@@ -8,6 +8,8 @@ Sur un nouvel email, il indiquera les propriétés de celui-ci qui seront visibl
 
 Il n'y a pas de configuration du plugin
 
+Node.js 20 ou plus récent est nécessaire.
+
 ## Configuration d'un équipement
 
 Il est nécessaire de fournir les informations d'accès à la boîte mail :
@@ -39,6 +41,8 @@ Les informations suivantes sont disponibles :
 
   Pièce jointe : quand les pièces jointes sont traitées, donne le chemin de sauvegarde de la pièce jointe (pour un traitement par datatransfert par exemple)
 
+  Connecté : 1 si le plugin est bien connecté à la boîte mail
+
 Les différentes informations sont de type évènementiel dès qu'un mail est reçu, l'information est enregistrée. On peut donc utiliser les différentes infos en déclencheur de scénario et en testant leur valeur.
 
 # FAQ
@@ -67,7 +71,7 @@ Après, on découpe le corps ligne par ligne et on regarde à quoi correspond ch
 
 Je n'ai pas d'informations qui remontent
 
-> Il faut bien vérifier les paramètres fournis et les logs
+> Il faut bien vérifier les paramètres fournis, la commande « Connecté » et le log maillistener_node
 
 ## Changelog
 

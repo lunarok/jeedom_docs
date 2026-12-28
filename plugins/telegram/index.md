@@ -44,6 +44,24 @@ Un contact doit envoyer un premier message texte pour être déclaré. Les fichi
 
 Pareil pour les groupes et le 'ask' marche sur les groupes (il ne marche pas pour le destinataire "Tous")
 
+### Utiliser le bot dans un groupe
+
+Par défaut, Telegram ne transmet pas tous les messages d'un groupe au bot : c'est le mode confidentialité. Le bot ne reçoit alors que les commandes et les réponses qui lui sont destinées. Pour qu'il reçoive tous les messages, il y a deux solutions :
+
+* nommer le bot administrateur du groupe
+
+* ou désactiver le mode confidentialité : envoyer `/setprivacy` à @BotFather, choisir le bot puis « Disable ». Il faut ensuite retirer le bot du groupe et l'ajouter de nouveau pour que le changement soit pris en compte
+
+Pour que le groupe apparaisse dans Jeedom :
+
+1. activer l'acceptation des nouveaux contacts sur l'équipement
+
+2. envoyer un message texte dans le groupe : une commande portant le nom du groupe est créée
+
+3. désactiver l'acceptation des nouveaux contacts si vous n'en attendez pas d'autres
+
+**Attention** : le groupe entier est déclaré comme un seul contact. Toutes les personnes présentes peuvent donc utiliser les interactions de Jeedom et répondre aux « ask ». Désactivez les interactions sur la commande du groupe si ce n'est pas souhaité.
+
 ### Envoyer des messages
 
 Les commandes actions permettent d'envoyer des messages. Il est possible de fournir des options pour les messages (dans la zone option, sous la forme option="valeur")
@@ -116,6 +134,10 @@ Il faut bien avoir une adresse en HTTPS, Telegram refuse d'utiliser une URL http
 >Je ne reçois pas un fichier envoyé
 
 Il faut vérifier que le user www-data a bien accès au fichier envoyé (et aux répertoires parents).
+
+>Le bot ne reçoit pas les messages d'un groupe
+
+Voir [Utiliser le bot dans un groupe](#utiliser-le-bot-dans-un-groupe)
 
 >Le 'ask' sur tous les destinataires ne marche pas
 
