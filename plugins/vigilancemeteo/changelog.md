@@ -2,6 +2,12 @@
 
 Important : en cas de mise à jour disponible pour laquelle il n'y a pas d'information dans cette section, c'est qu'elle n'intègre aucune nouveauté majeure. Cela peut être un ajout de documentation, une correction de documentation, des traductions ou bien de la correction de bugs mineurs.
 
+## 30 décembre 2026
+
+- **Vigilance outre-mer** : La Réunion, Guadeloupe, Martinique, Guyane, Mayotte, Saint-Martin et Saint-Barthélemy sont pris en charge. Sauvegarder chaque équipement existant pour créer la commande `mer`
+- Alertes cycloniques : le niveau est ramené aux quatre couleurs habituelles (violet devient rouge, pré-alerte devient jaune) et `risque` garde le nom d'origine, par exemple « cyclone violet »
+- Pollens : le log précise que l'indice d'Atmo France ne couvre pas l'outre-mer, les niveaux y restent à « inconnu »
+
 ## 28 décembre 2026
 
 - **Action nécessaire pour le surf** : choisir une localisation puis sauvegarder chaque équipement existant
